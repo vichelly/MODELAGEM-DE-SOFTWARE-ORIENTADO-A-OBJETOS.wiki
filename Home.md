@@ -1,1 +1,1 @@
-Welcome to the Home Broker wiki!
+Bem vindo a pagina principal do Home Broker!
