@@ -44,8 +44,8 @@
 | ---------------- | ------------------------------ |
 | *Função* | Simular compra e venda de ações |
 | *Atores* | Usuário |
-| *Pré-Condição* | Ter escolhido uma ação |
-| *Pós-Condição* | Possibilidade de simular negocios de compra e venda |
+| *Pré-Condição* | Estar logado |
+| *Pós-Condição* | Possibilidade de simular negócios de compra e venda |
 | *Fluxo Principal* | 1a. Cria um ambiente de simulação de negócios<br>2a. Possui todas as funções presentes em “6. Solicitar ordens de compra” e “7. Solicitar ordens de venda”<br> 3a. Após a finalização, é possível ir até “6. Solicitar ordens de compra” ou “7. Solicitar ordens de venda” e solicitar OCs ou OVs de verdade|
 | *Fluxo Alternativo* | - |
 | *Fluxo de Exceção* | - |
