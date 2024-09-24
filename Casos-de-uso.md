@@ -76,8 +76,8 @@
 | *Atores* | Usuário |
 | *Pré-Condição* | Estar logado |
 | *Pós-Condição* | Acesso a carteira de ações |
-| *Fluxo Principal* | 1p. Usuário consegue agrupar ações na carteira<br>2p. Usuário realiza criação de grupos de ação |
-| *Fluxo Alternativo* | 1a. Usuário realiza cotação das ações em carteira<br> 2a. Usuário personaliza a visualização de cotações|
+| *Fluxo Principal* | 1p. Usuário solicita visualização de ações na carteira.<br>2p. Usuário recebe a lista de ações em sua carteira |
+| *Fluxo Alternativo* | 1a. Usuário realiza cotação das ações em carteira<br> 2a. Usuário personaliza a visualização de cotações <br/> 3a. Usuário consegue agrupar ações na carteira<br>4a. Usuário realiza criação de grupos de ação|
 | *Fluxo de Exceção* | 1e. O usuário não ter realizado nenhuma compra ou venda de ações<br>2e. Retorna a “4. Verificação de ações” |
 
 | Identificação | 9. Visualizar resultados |
