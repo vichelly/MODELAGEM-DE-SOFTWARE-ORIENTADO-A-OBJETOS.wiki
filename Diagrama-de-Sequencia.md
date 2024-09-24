@@ -18,6 +18,7 @@
 ![image](https://github.com/user-attachments/assets/722cd995-a438-4b81-a139-c6113093b866)
 
 # 7. Solicitar ordens de venda
+![Imagem do WhatsApp de 2024-09-24 à(s) 20 33 23_aadfbf00](https://github.com/user-attachments/assets/50924d9e-1460-41c3-879e-3aaecc2b39f0)
 
 # 8. Visualizar carteira de ações 
 
