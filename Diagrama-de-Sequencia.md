@@ -1,7 +1,6 @@
 # 1. Realizar cadastro do usuário
 
 ![image](https://github.com/user-attachments/assets/fb7120f8-ad26-4497-a306-b66b2571bde4)
-![image](https://github.com/user-attachments/assets/0d1b3790-c7f7-4434-a256-6c38e4ee38ca)
 
 # 2. Realizar login no sistema
 
