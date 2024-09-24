@@ -7,6 +7,7 @@
 ![image](https://github.com/user-attachments/assets/bbab4794-9856-46a3-a817-f6ca912548d7)
 
 # 3. Visualizar guia de iniciante
+![image](https://github.com/user-attachments/assets/9a9f7c0c-9537-48bd-83a1-0e2cc4a9dcfc)
 
 # 4. Verificação de ações
 
