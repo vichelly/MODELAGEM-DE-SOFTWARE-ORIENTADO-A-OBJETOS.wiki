@@ -15,7 +15,7 @@
 
 # 6. Solicitar ordens de compra
 
-![image](https://github.com/user-attachments/assets/ef13d611-5d32-4e33-b8e5-bfbb1621f093)
+![image](https://github.com/user-attachments/assets/722cd995-a438-4b81-a139-c6113093b866)
 
 # 7. Solicitar ordens de venda
 
