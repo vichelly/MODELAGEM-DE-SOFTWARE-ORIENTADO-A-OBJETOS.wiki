@@ -1,4 +1,4 @@
-![casos de uso](https://github.com/user-attachments/assets/4760eb8a-b275-4de8-a75a-f51d9d034aeb)
+![image](https://github.com/user-attachments/assets/73bbd80b-e204-471e-90a6-c1e33964d1d5)
 
 | Identificação | 1. Realizar cadastro do cliente |
 | ---------------- | ------------------------------ |
