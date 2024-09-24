@@ -20,4 +20,7 @@
 
 # 8. Visualizar carteira de ações 
 
+![image](https://github.com/user-attachments/assets/0100c321-f9c1-4343-bec5-972a3d0e974b)
+
+
 # 9. Visualizar resultados
