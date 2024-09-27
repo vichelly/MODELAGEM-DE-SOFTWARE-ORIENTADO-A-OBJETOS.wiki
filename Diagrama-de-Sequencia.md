@@ -29,3 +29,4 @@
 
 
 # 9. Visualizar resultados
+![image](https://github.com/user-attachments/assets/98af1c50-e263-44c4-939d-45c8e05c11e7)
