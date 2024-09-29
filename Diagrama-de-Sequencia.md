@@ -11,6 +11,9 @@
 
 # 4. Verificação de ações
 
+![image](https://github.com/user-attachments/assets/6d4de1dd-c6d7-4c9b-a6d8-5bf8afdd3f3c)
+
+
 # 5. Simulação de negócios (compra/venda)
 
 ![image](https://github.com/user-attachments/assets/20397909-8887-488d-ac2e-925edeba9504)
