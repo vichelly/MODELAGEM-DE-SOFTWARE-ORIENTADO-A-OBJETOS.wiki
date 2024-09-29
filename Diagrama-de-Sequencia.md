@@ -4,7 +4,7 @@
 
 # 2. Realizar login no sistema
 
-![image](https://github.com/user-attachments/assets/bbab4794-9856-46a3-a817-f6ca912548d7)
+![image](https://github.com/user-attachments/assets/786ec2dc-a473-48af-91b3-260704b457d4)
 
 # 3. Visualizar guia de iniciante
 ![image](https://github.com/user-attachments/assets/9a9f7c0c-9537-48bd-83a1-0e2cc4a9dcfc)
