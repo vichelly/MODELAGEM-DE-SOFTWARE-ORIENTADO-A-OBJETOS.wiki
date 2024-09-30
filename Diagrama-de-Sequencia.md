@@ -15,8 +15,7 @@
 
 
 # 5. Simulação de negócios (compra/venda)
-
-![image](https://github.com/user-attachments/assets/20397909-8887-488d-ac2e-925edeba9504)
+![image](https://github.com/user-attachments/assets/ffc5dd64-b1a9-40ae-9d84-201c0014d13b)
 
 
 # 6. Solicitar ordens de compra
