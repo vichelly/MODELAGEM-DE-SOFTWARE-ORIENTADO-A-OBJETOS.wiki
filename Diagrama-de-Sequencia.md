@@ -32,4 +32,4 @@
 
 
 # 9. Visualizar resultados
-![image](https://github.com/user-attachments/assets/98af1c50-e263-44c4-939d-45c8e05c11e7)
+![image](https://github.com/user-attachments/assets/d12c5e3b-b9fe-4dd3-ba18-d33a8a5a1088)
