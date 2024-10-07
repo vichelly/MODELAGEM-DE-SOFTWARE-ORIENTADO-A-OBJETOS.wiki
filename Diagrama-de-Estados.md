@@ -8,6 +8,9 @@
 
 # 3. Carteira 
 
+![image](https://github.com/user-attachments/assets/3fd55265-13b4-4caa-9fc7-e4e13929fb69)
+
+
 # 4. Simulação
 ![image](https://github.com/user-attachments/assets/fdb1ee83-08c9-45da-ac9c-f2e89edbc736)
 
