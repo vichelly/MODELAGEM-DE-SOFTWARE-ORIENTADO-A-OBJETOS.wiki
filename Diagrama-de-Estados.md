@@ -7,6 +7,8 @@
 # 3. Carteira 
 
 # 4. Simulação
+![image](https://github.com/user-attachments/assets/fdb1ee83-08c9-45da-ac9c-f2e89edbc736)
+
 
 # 5. Ordem
 
