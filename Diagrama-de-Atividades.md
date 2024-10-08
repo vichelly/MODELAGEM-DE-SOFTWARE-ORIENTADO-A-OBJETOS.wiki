@@ -2,4 +2,22 @@
 
 ![image](https://github.com/user-attachments/assets/b2f81cc4-0e03-4d45-a720-90dfc9110bc9)
 
+# 2. Realizar login no sistema
+
+![image](https://github.com/user-attachments/assets/084613e3-1af9-4c6c-89dc-5f54bf0dab05)
+
+# 3. Visualizar guia de iniciante
+
+# 4. Verificação de ações
+
+# 5. Simulação de negócios
+
+# 6. Solicitar ordens de compra
+
+# 7. Solicitar ordens de venda
+
+# 8. Visualizar carteira de ações
+
+# 9. Visualizar resultados
+
 
