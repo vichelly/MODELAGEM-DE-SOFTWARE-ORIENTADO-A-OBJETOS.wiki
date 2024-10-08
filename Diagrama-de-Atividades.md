@@ -8,7 +8,12 @@
 
 # 3. Visualizar guia de iniciante
 
+![image](https://github.com/user-attachments/assets/4cc39b07-8ea7-42aa-9dd8-cef3e0a192a7)
+
+
 # 4. Verificação de ações
+
+
 
 # 5. Simulação de negócios
 
