@@ -5,6 +5,8 @@
 # 2. Realizar login no sistema
 
 ![image](https://github.com/user-attachments/assets/084613e3-1af9-4c6c-89dc-5f54bf0dab05)
+![image](https://github.com/user-attachments/assets/cd3e330a-7497-4eb0-97e7-411f7d385332)
+
 
 # 3. Visualizar guia de iniciante
 
