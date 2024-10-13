@@ -4,7 +4,6 @@
 
 # 2. Realizar login no sistema
 
-![image](https://github.com/user-attachments/assets/084613e3-1af9-4c6c-89dc-5f54bf0dab05)
 ![image](https://github.com/user-attachments/assets/cd3e330a-7497-4eb0-97e7-411f7d385332)
 
 
@@ -28,6 +27,8 @@
 # 7. Solicitar ordens de venda
 
 # 8. Visualizar carteira de ações
+
+![image](https://github.com/user-attachments/assets/5235bef4-0893-4289-aab6-5a471bc31ffb)
 
 # 9. Visualizar resultados
 
