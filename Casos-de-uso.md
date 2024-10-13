@@ -37,7 +37,7 @@
 | *Pré-Condição* | Estar logado  |
 | *Pós-Condição* | Acesso as informações de ações de compra e venda |
 | *Fluxo Principal* | 1p. API da B3 envia os dados atuais das ações<br>2p. Apresenta gráficos de intraday e histórico das ações<br>3p. Usuário seleciona a ação desejada<br>4p. O gráfico apresenta valor atual, abertura, fechamento anterior, máximo, mínimo |
-| *Fluxo Alternativo* | 1a. Botão de "negócio rápido"<br>2a. Apresenta gráficos de intraday e histórico das ações<br>3a. Retorna ao fluxo principal 3p |
+| *Fluxo Alternativo* | 1a. Botão de "negócio rápido"<br>2a. Sistema escolher uma ação para o usuário<br>3a. Retorna ao fluxo principal 4p |
 | *Fluxo de Exceção* | - |
 
 | Identificação | 5. Simulação de negócios (compra / venda) |
