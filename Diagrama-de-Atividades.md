@@ -20,7 +20,7 @@
 ![image](https://github.com/user-attachments/assets/3786610a-b745-4acd-89b9-594284d3b3da)
 
 # 6. Solicitar ordens de compra
-![image](https://github.com/user-attachments/assets/b9ed5fc4-c7d2-412c-ad26-409d68f5e443)
+![image](https://github.com/user-attachments/assets/52957c1d-09f5-44ee-808a-15a2cbdd336d)
 
 # 7. Solicitar ordens de venda
 ![image](https://github.com/user-attachments/assets/ff9253d4-6488-4c4f-9cb7-cf414bff5bf8)
