@@ -23,6 +23,8 @@
 ![image](https://github.com/user-attachments/assets/b9ed5fc4-c7d2-412c-ad26-409d68f5e443)
 
 # 7. Solicitar ordens de venda
+![image](https://github.com/user-attachments/assets/ff9253d4-6488-4c4f-9cb7-cf414bff5bf8)
+
 
 # 8. Visualizar carteira de ações
 
